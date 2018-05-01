@@ -48,7 +48,7 @@ browser size <width>,<height>
 ``` 
 
 ### `browser pos`
-Moves the browse window to the specified screen position.
+[todo] Moves the browse window to the specified screen position.
 ```
 browser pos <x>,<y>
 ``` 
@@ -66,13 +66,13 @@ browser refresh
 ``` 
 
 ### `browser back`
-Navigate backward, same as pressing the back button.
+[todo] Navigate backward, same as pressing the back button.
 ```
 browser back
 ``` 
 
 ### `browser forward`
-Navigate forward, same as pressing the forward button..
+[todo] Navigate forward, same as pressing the forward button..
 ```
 browser forward
 ``` 
