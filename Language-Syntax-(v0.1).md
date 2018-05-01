@@ -134,17 +134,10 @@ exec <command> { }
 ```
 
 ### `exec-include`
-Similar to `exec` except that if the script returns an exit status of 0, standard output 
+`[todo]` Similar to `exec` except that if the script returns an exit status of 0, standard output 
 from the command is processed as an included test script.
 ```
 exec-include <command> { args ... }
-```
-
-### `debugger`
-Used to aid debugging the test engine, allows setting of a breakpoint within a script 
-when running the engine under eclipse.
-```
-debugger
 ```
 
 ### `sleep`
@@ -205,7 +198,7 @@ call <verb> { <arg ...> }
 ```
 
 ### `alert`
-Allows the script to respond to browser alerts.  Only supported verb is *```accept``` which OKs the dialog.
+`[todo]` Allows the script to respond to browser alerts.  Only supported verb is *```accept``` which OKs the dialog.
 ```
 alert accept
 ```
