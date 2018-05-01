@@ -1,6 +1,6 @@
-Scripting Language
-==================
-The test engine processes test scripts which comprise lists of commands and tests using the following syntax:
+Dalang Script
+=============
+The dalang script engine processes test scripts which comprise lists of commands and tests using the following syntax:
 
 ### Basic Syntax
 The parser consumes words and strings and integers separated by white space.  `//` and 
