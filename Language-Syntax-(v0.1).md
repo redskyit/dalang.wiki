@@ -48,7 +48,7 @@ browser size <width>,<height>
 ``` 
 
 ### `browser pos`
-[todo] Moves the browse window to the specified screen position.
+`[todo]` Moves the browse window to the specified screen position.
 ```
 browser pos <x>,<y>
 ``` 
@@ -66,13 +66,13 @@ browser refresh
 ``` 
 
 ### `browser back`
-[todo] Navigate backward, same as pressing the back button.
+`[todo]` Navigate backward, same as pressing the back button.
 ```
 browser back
 ``` 
 
 ### `browser forward`
-[todo] Navigate forward, same as pressing the forward button..
+`[todo]` Navigate forward, same as pressing the forward button..
 ```
 browser forward
 ``` 
@@ -99,7 +99,7 @@ include "<filename>"
 A synonym for `function`.
 
 ### `function` | `alias`
-Define a function or alias (there are interchangable) that can be called using its 
+Define a function or alias (they are interchangeable) that can be called using its 
 name. They become keywords that can be used anywhere a keyword can and can optionally 
 support passing a fixed number of named arguments.
 ```
