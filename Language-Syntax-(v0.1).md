@@ -66,13 +66,13 @@ browser refresh
 ``` 
 
 ### `browser back`
-`[todo]` Navigate backward, same as pressing the back button.
+Navigate backward, same as pressing the back button.
 ```
 browser back
 ``` 
 
 ### `browser forward`
-`[todo]` Navigate forward, same as pressing the forward button..
+Navigate forward, same as pressing the forward button..
 ```
 browser forward
 ``` 
