@@ -134,7 +134,7 @@ exec <command> { }
 ```
 
 ### `exec-include`
-`[todo]` Similar to `exec` except that if the script returns an exit status of 0, standard output 
+Similar to `exec` except that if the script returns an exit status of 0, standard output 
 from the command is processed as an included test script.
 ```
 exec-include <command> { args ... }
