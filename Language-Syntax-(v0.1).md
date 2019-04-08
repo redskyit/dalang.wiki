@@ -177,6 +177,12 @@ push wait
 pop wait
 ```
 
+### `wait-for`
+Wait for an event. Currently only one event is supported, `navigation`. Use this after performing an action that reloads the page, for instance submitting a form. This command waits for the page to finish loading, and re-initialises the testing context to testing can continue.
+```
+wait-for navigation
+```
+
 ### `if`
 If the test-statements yield a positive result (only selectors can do this) the then 
 part is processed otherwise the else part is processed.
