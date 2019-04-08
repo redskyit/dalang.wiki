@@ -400,7 +400,32 @@ send $<name>
 send "$(<name>)"
 send "Test $(<name>)"
 ```
- 
+
+### `sendkey`
+Sends a special character to current context. Note that this does not replace the current contents, 
+it adds to them.
+```
+send <charCode>
+```
+Within a `function` | `alias` with named parameters:-
+```
+sendkey $<name>
+sendkey "$(<name>)"
+sendkey "Test $(<name>)"
+```
+
+### `press`
+Simulate pressing a keyboard key. A list of key names can be found here: https://github.com/GoogleChrome/puppeteer/blob/master/lib/USKeyboardLayout.js#L33
+```
+press <keyName>
+```
+Within a `function` | `alias` with named parameters:-
+```
+press $<name>
+press "$(<name>)"
+press "Test $(<name>)"
+```
+
 ### `set`
 Set the current context to the specified value.  The set command is equivalent to doing 
 `clear send "string"`.
